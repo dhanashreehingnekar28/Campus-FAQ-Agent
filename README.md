@@ -177,9 +177,6 @@ The initial keyword-only version achieved 9/20 on a fresh paraphrased evaluation
 
 These are development-stage results, not a final independent benchmark.
 
-## 📸 Screenshots
-<img width="1535" height="713" alt="image" src="https://github.com/user-attachments/assets/af59f680-642f-4001-8bba-eb03c336265f" />
-<img width="1516" height="702" alt="image" src="https://github.com/user-attachments/assets/fdd2b124-272b-4f24-8c92-215b867830f6" />
 
 
 
