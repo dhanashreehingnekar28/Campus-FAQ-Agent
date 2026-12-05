@@ -1,0 +1,21 @@
+question,expected
+What is the minimum attendance required?,attendance.md > Minimum attendance
+How much attendance do I need to sit for the exam?,attendance.md > Minimum attendance
+When should I submit a medical leave request?,attendance.md > Medical leave
+What is the passing mark in a course?,examinations.md > Passing marks
+How do I apply for revaluation?,examinations.md > Revaluation
+What is the revaluation fee?,examinations.md > Revaluation
+When are hall tickets issued?,examinations.md > Hall ticket
+What are the library timings?,library.md > Library timings
+Is the library open on Sunday?,library.md > Library timings
+How many books can I borrow?,library.md > Borrowing books
+What is the fine for a late library book?,library.md > Late fine
+What is the minimum internship duration?,internships.md > Duration and credits
+How many credits is the internship?,internships.md > Duration and credits
+Who gives internship approval?,internships.md > Approval
+When do I submit the internship report?,internships.md > Internship report
+What is the hostel fee?,IDK
+Who is the principal?,IDK
+What is the average placement package?,IDK
+Is there a bus service to campus?,IDK
+What is the capital of France?,IDK

@@ -1,0 +1,21 @@
+question,expected
+What attendance percentage makes me eligible for finals?,attendance.md > Minimum attendance
+I missed classes due to illness. What is the deadline for informing?,attendance.md > Medical leave
+What score is needed to clear a subject?,examinations.md > Passing marks
+"I am unhappy with my result, can my answer sheet be checked again?",examinations.md > Revaluation
+How much money does rechecking cost?,examinations.md > Revaluation
+How soon before exams will the admit card come out?,examinations.md > Hall ticket
+Until what time does the library stay open?,library.md > Library timings
+What is the maximum number of books I can take home?,library.md > Borrowing books
+What will I be charged for an overdue book?,library.md > Late fine
+How long should my internship be?,internships.md > Duration and credits
+Do I need permission before joining an internship?,internships.md > Approval
+What is the deadline for the internship completion certificate?,internships.md > Internship report
+How much is the tuition fee?,IDK
+When does the library canteen serve lunch?,IDK
+What is the stipend for an internship?,IDK
+Can I get a scholarship for good attendance?,IDK
+What is the fine for missing an exam?,IDK
+Who is the library head?,IDK
+How do I apply for a hostel room?,IDK
+What is the dress code for exams?,IDK

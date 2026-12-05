@@ -1,0 +1,11 @@
+question,expected
+What percentage do I need to pass?,examinations.md > Passing marks
+What is the penalty if I return a book late?,library.md > Late fine
+Can I get my paper rechecked?,examinations.md > Revaluation
+For how many days can I keep a borrowed book?,library.md > Borrowing books
+"I was sick, what certificate should I give?",attendance.md > Medical leave
+Where can I download my hall ticket?,examinations.md > Hall ticket
+What is the admission fee?,IDK
+What is the fine for ragging?,IDK
+What are the canteen timings?,IDK
+Does the library have a printing facility?,IDK
